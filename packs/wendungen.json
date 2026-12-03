@@ -1,0 +1,2286 @@
+{
+ "id": "wendungen",
+ "title": "Wendungen & Wortschatz aus der Grammatik",
+ "description": "Wörter, Alltagswendungen, Verben mit Präposition und nützliche Ausdrücke aus „Essential Dutch Grammar“ sowie fehlende Grundwörter.",
+ "lessons": [
+  {
+   "id": "l-0261",
+   "title": "Wendungen & Wortschatz 1",
+   "type": "words",
+   "order": 1960,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0262",
+   "title": "Wendungen & Wortschatz 2",
+   "type": "words",
+   "order": 1970,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0263",
+   "title": "Wendungen & Wortschatz 3",
+   "type": "words",
+   "order": 1980,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0264",
+   "title": "Wendungen & Wortschatz 4",
+   "type": "words",
+   "order": 1990,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0265",
+   "title": "Wendungen & Wortschatz 5",
+   "type": "words",
+   "order": 2000,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0266",
+   "title": "Wendungen & Wortschatz 6",
+   "type": "words",
+   "order": 2010,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0267",
+   "title": "Wendungen & Wortschatz 7",
+   "type": "words",
+   "order": 2020,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0268",
+   "title": "Wendungen & Wortschatz 8",
+   "type": "words",
+   "order": 2030,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0269",
+   "title": "Wendungen & Wortschatz 9",
+   "type": "words",
+   "order": 2040,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0270",
+   "title": "Wendungen & Wortschatz 10",
+   "type": "words",
+   "order": 2050,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0271",
+   "title": "Wendungen & Wortschatz 11",
+   "type": "words",
+   "order": 2060,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0272",
+   "title": "Wendungen & Wortschatz 12",
+   "type": "words",
+   "order": 2070,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0273",
+   "title": "Wendungen & Wortschatz 13",
+   "type": "words",
+   "order": 2080,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0274",
+   "title": "Wendungen & Wortschatz 14",
+   "type": "words",
+   "order": 2090,
+   "chapter": "Aus der Grammatik"
+  },
+  {
+   "id": "l-0260",
+   "title": "Nützliche Ausdrücke",
+   "type": "sentences",
+   "order": 280,
+   "chapter": "Nützliche Ausdrücke"
+  }
+ ],
+ "words": [
+  {
+   "id": "w-1117",
+   "nl": "stelen",
+   "de": "stehlen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Iemand heeft mijn fiets gestolen.",
+     "de": "Jemand hat mein Fahrrad gestohlen."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1117
+  },
+  {
+   "id": "w-1229",
+   "nl": "respect",
+   "de": "der Respekt",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Ik heb veel respect voor haar.",
+     "de": "Ich habe viel Respekt vor ihr."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1229
+  },
+  {
+   "id": "w-1360",
+   "nl": "boeken",
+   "de": "buchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "We hebben een hotel geboekt.",
+     "de": "Wir haben ein Hotel gebucht."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1360
+  },
+  {
+   "id": "w-1362",
+   "nl": "reizen",
+   "de": "reisen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Zij reist graag naar Italië.",
+     "de": "Sie reist gern nach Italien."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1362
+  },
+  {
+   "id": "w-1424",
+   "nl": "tip",
+   "de": "der Tipp",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Heb je een goede tip voor mij?",
+     "de": "Hast du einen guten Tipp für mich?"
+    }
+   ],
+   "lesson": "l-0261",
+   "plural": "tips",
+   "rank": 1424
+  },
+  {
+   "id": "w-1478",
+   "nl": "welkom",
+   "de": "willkommen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Welkom in Den Haag!",
+     "de": "Willkommen in Den Haag!"
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1478
+  },
+  {
+   "id": "w-1491",
+   "nl": "sorry",
+   "de": "Entschuldigung, tut mir leid",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Sorry, ik ben te laat.",
+     "de": "Entschuldigung, ich bin zu spät."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1491
+  },
+  {
+   "id": "w-1562",
+   "nl": "zeventig",
+   "de": "siebzig",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Mijn opa is zeventig jaar.",
+     "de": "Mein Opa ist siebzig Jahre alt."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1562
+  },
+  {
+   "id": "w-1578",
+   "nl": "nood",
+   "de": "die Not",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "In geval van nood bel je 112.",
+     "de": "Im Notfall rufst du 112 an."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1578
+  },
+  {
+   "id": "w-1649",
+   "nl": "kwart",
+   "de": "das Viertel",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Het is kwart over vier.",
+     "de": "Es ist Viertel nach vier."
+    }
+   ],
+   "lesson": "l-0261",
+   "rank": 1649
+  },
+  {
+   "id": "w-1681",
+   "nl": "waaraan",
+   "de": "woran",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Waaraan denk je?",
+     "de": "Woran denkst du?"
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 1681
+  },
+  {
+   "id": "w-1731",
+   "nl": "erover",
+   "de": "darüber",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "nl": "We hebben erover gepraat.",
+     "de": "Wir haben darüber gesprochen."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 1731
+  },
+  {
+   "id": "w-2040",
+   "nl": "daaraan",
+   "de": "daran",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Daaraan heb ik niet gedacht.",
+     "de": "Daran habe ich nicht gedacht."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 2040
+  },
+  {
+   "id": "w-1745",
+   "nl": "wegen",
+   "de": "wiegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Het pakket weegt twee kilo.",
+     "de": "Das Paket wiegt zwei Kilo."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 1745
+  },
+  {
+   "id": "w-1972",
+   "nl": "rit",
+   "de": "die Fahrt",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De rit naar Utrecht duurt een uur.",
+     "de": "Die Fahrt nach Utrecht dauert eine Stunde."
+    }
+   ],
+   "lesson": "l-0262",
+   "plural": "ritten",
+   "rank": 1972
+  },
+  {
+   "id": "w-1974",
+   "nl": "spijt",
+   "de": "das Bedauern (spijt hebben = bereuen)",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik heb spijt van mijn woorden.",
+     "de": "Ich bereue meine Worte."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 1974
+  },
+  {
+   "id": "w-1984",
+   "nl": "plat",
+   "de": "flach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Nederland is een plat land.",
+     "de": "Die Niederlande sind ein flaches Land."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 1984
+  },
+  {
+   "id": "w-2025",
+   "nl": "haven",
+   "de": "der Hafen",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De haven van Rotterdam is groot.",
+     "de": "Der Hafen von Rotterdam ist groß."
+    }
+   ],
+   "lesson": "l-0262",
+   "plural": "havens",
+   "rank": 2025
+  },
+  {
+   "id": "w-2080",
+   "nl": "houten",
+   "de": "hölzern, aus Holz",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "We hebben een houten tafel.",
+     "de": "Wir haben einen Holztisch."
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 2080
+  },
+  {
+   "id": "w-2116",
+   "nl": "raden",
+   "de": "raten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Raad eens wie er komt!",
+     "de": "Rate mal, wer kommt!"
+    }
+   ],
+   "lesson": "l-0262",
+   "rank": 2116
+  },
+  {
+   "id": "w-2118",
+   "nl": "drama",
+   "de": "das Drama",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Dat was echt een drama.",
+     "de": "Das war wirklich ein Drama."
+    }
+   ],
+   "lesson": "l-0263",
+   "plural": "drama's",
+   "rank": 2118
+  },
+  {
+   "id": "w-4822",
+   "nl": "vers",
+   "de": "frisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik koop vers brood bij de bakker.",
+     "de": "Ich kaufe frisches Brot beim Bäcker."
+    }
+   ],
+   "lesson": "l-0263",
+   "rank": 4822
+  },
+  {
+   "id": "w-2247",
+   "nl": "ton",
+   "de": "die Tonne",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De vrachtwagen weegt tien ton.",
+     "de": "Der Lastwagen wiegt zehn Tonnen."
+    }
+   ],
+   "lesson": "l-0263",
+   "plural": "tonnen",
+   "rank": 2247
+  },
+  {
+   "id": "w-2316",
+   "nl": "bakken",
+   "de": "backen; braten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Mijn moeder bakt een taart.",
+     "de": "Meine Mutter backt einen Kuchen."
+    }
+   ],
+   "lesson": "l-0263",
+   "rank": 2316
+  },
+  {
+   "id": "w-2332",
+   "nl": "ring",
+   "de": "der Ring",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ze draagt een gouden ring.",
+     "de": "Sie trägt einen goldenen Ring."
+    }
+   ],
+   "lesson": "l-0263",
+   "plural": "ringen",
+   "rank": 2332
+  },
+  {
+   "id": "w-2342",
+   "nl": "omstreeks",
+   "de": "gegen, ungefähr (Zeit)",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij komt omstreeks drie uur.",
+     "de": "Er kommt gegen drei Uhr."
+    }
+   ],
+   "lesson": "l-0263",
+   "rank": 2342
+  },
+  {
+   "id": "w-2343",
+   "nl": "humor",
+   "de": "der Humor",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hij heeft veel humor.",
+     "de": "Er hat viel Humor."
+    }
+   ],
+   "lesson": "l-0263",
+   "rank": 2343
+  },
+  {
+   "id": "w-2361",
+   "nl": "verliefd",
+   "de": "verliebt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ze zijn erg verliefd.",
+     "de": "Sie sind sehr verliebt."
+    }
+   ],
+   "lesson": "l-0263",
+   "rank": 2361
+  },
+  {
+   "id": "w-2384",
+   "nl": "cursus",
+   "de": "der Kurs",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik volg een cursus Nederlands.",
+     "de": "Ich mache einen Niederländischkurs."
+    }
+   ],
+   "lesson": "l-0263",
+   "plural": "cursussen",
+   "rank": 2384
+  },
+  {
+   "id": "w-2424",
+   "nl": "identiteit",
+   "de": "die Identität",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Kunt u uw identiteit bewijzen?",
+     "de": "Können Sie sich ausweisen?"
+    }
+   ],
+   "lesson": "l-0263",
+   "plural": "identiteiten",
+   "rank": 2424
+  },
+  {
+   "id": "w-2449",
+   "nl": "dronken",
+   "de": "betrunken",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij was een beetje dronken.",
+     "de": "Er war ein bisschen betrunken."
+    }
+   ],
+   "lesson": "l-0264",
+   "rank": 2449
+  },
+  {
+   "id": "w-3618",
+   "nl": "trouw",
+   "de": "treu",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Een hond is een trouw dier.",
+     "de": "Ein Hund ist ein treues Tier."
+    }
+   ],
+   "lesson": "l-0264",
+   "rank": 3618
+  },
+  {
+   "id": "w-2743",
+   "nl": "bad",
+   "de": "das Bad, die Badewanne",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "De kinderen zitten in bad.",
+     "de": "Die Kinder sitzen in der Badewanne."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "baden",
+   "rank": 2743
+  },
+  {
+   "id": "w-2771",
+   "nl": "doorbrengen",
+   "de": "verbringen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "We hebben de zomer in Frankrijk doorgebracht.",
+     "de": "Wir haben den Sommer in Frankreich verbracht."
+    }
+   ],
+   "lesson": "l-0264",
+   "rank": 2771
+  },
+  {
+   "id": "w-3032",
+   "nl": "koe",
+   "de": "die Kuh",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De koeien staan in de wei.",
+     "de": "Die Kühe stehen auf der Weide."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "koeien",
+   "rank": 3032
+  },
+  {
+   "id": "w-3038",
+   "nl": "paus",
+   "de": "der Papst",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De paus woont in Rome.",
+     "de": "Der Papst wohnt in Rom."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "pausen",
+   "rank": 3038
+  },
+  {
+   "id": "w-3096",
+   "nl": "pen",
+   "de": "der Stift, der Kuli",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Mag ik je pen even lenen?",
+     "de": "Darf ich mir kurz deinen Stift leihen?"
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "pennen",
+   "rank": 3096
+  },
+  {
+   "id": "w-3144",
+   "nl": "hobby",
+   "de": "das Hobby",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Lezen is mijn grootste hobby.",
+     "de": "Lesen ist mein größtes Hobby."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "hobby's",
+   "rank": 3144
+  },
+  {
+   "id": "w-3177",
+   "nl": "stage",
+   "de": "das Praktikum",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ze loopt stage bij een bank.",
+     "de": "Sie macht ein Praktikum bei einer Bank."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "stages",
+   "rank": 3177
+  },
+  {
+   "id": "w-3274",
+   "nl": "bril",
+   "de": "die Brille",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik kan mijn bril niet vinden.",
+     "de": "Ich kann meine Brille nicht finden."
+    }
+   ],
+   "lesson": "l-0264",
+   "plural": "brillen",
+   "rank": 3274
+  },
+  {
+   "id": "w-3275",
+   "nl": "dol",
+   "de": "verrückt (dol op = ganz wild auf)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ze is dol op chocola.",
+     "de": "Sie ist ganz verrückt nach Schokolade."
+    }
+   ],
+   "lesson": "l-0265",
+   "rank": 3275
+  },
+  {
+   "id": "w-3306",
+   "nl": "kwalijk",
+   "de": "übel (kwalijk nemen = übel nehmen)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Neem het me niet kwalijk.",
+     "de": "Nimm es mir nicht übel."
+    }
+   ],
+   "lesson": "l-0265",
+   "rank": 3306
+  },
+  {
+   "id": "w-3308",
+   "nl": "roos",
+   "de": "die Rose",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hij geeft haar een rode roos.",
+     "de": "Er schenkt ihr eine rote Rose."
+    }
+   ],
+   "lesson": "l-0265",
+   "plural": "rozen",
+   "rank": 3308
+  },
+  {
+   "id": "w-3342",
+   "nl": "stal",
+   "de": "der Stall",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Het paard staat in de stal.",
+     "de": "Das Pferd steht im Stall."
+    }
+   ],
+   "lesson": "l-0265",
+   "plural": "stallen",
+   "rank": 3342
+  },
+  {
+   "id": "w-3399",
+   "nl": "docent",
+   "de": "der Dozent, der Lehrer",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De docent legt de grammatica uit.",
+     "de": "Der Dozent erklärt die Grammatik."
+    }
+   ],
+   "lesson": "l-0265",
+   "plural": "docenten",
+   "rank": 3399
+  },
+  {
+   "id": "w-3468",
+   "nl": "lawaai",
+   "de": "der Lärm",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Wat een lawaai!",
+     "de": "Was für ein Lärm!"
+    }
+   ],
+   "lesson": "l-0265",
+   "rank": 3468
+  },
+  {
+   "id": "w-3546",
+   "nl": "hal",
+   "de": "die Halle; der Flur",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hang je jas maar in de hal.",
+     "de": "Häng deine Jacke ruhig in den Flur."
+    }
+   ],
+   "lesson": "l-0265",
+   "plural": "hallen",
+   "rank": 3546
+  },
+  {
+   "id": "w-3547",
+   "nl": "glad",
+   "de": "glatt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "De weg is glad door de sneeuw.",
+     "de": "Die Straße ist glatt vom Schnee."
+    }
+   ],
+   "lesson": "l-0265",
+   "rank": 3547
+  },
+  {
+   "id": "w-3615",
+   "nl": "gieten",
+   "de": "gießen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik giet water in de vaas.",
+     "de": "Ich gieße Wasser in die Vase."
+    }
+   ],
+   "lesson": "l-0265",
+   "rank": 3615
+  },
+  {
+   "id": "w-3664",
+   "nl": "piano",
+   "de": "das Klavier",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Zij speelt piano.",
+     "de": "Sie spielt Klavier."
+    }
+   ],
+   "lesson": "l-0265",
+   "plural": "piano's",
+   "rank": 3664
+  },
+  {
+   "id": "w-3724",
+   "nl": "kus",
+   "de": "der Kuss",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hij geeft haar een kus.",
+     "de": "Er gibt ihr einen Kuss."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "kussen",
+   "rank": 3724
+  },
+  {
+   "id": "w-3826",
+   "nl": "pet",
+   "de": "die Mütze, die Kappe",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hij draagt een blauwe pet.",
+     "de": "Er trägt eine blaue Kappe."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "petten",
+   "rank": 3826
+  },
+  {
+   "id": "w-3863",
+   "nl": "woonkamer",
+   "de": "das Wohnzimmer",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We zitten in de woonkamer.",
+     "de": "Wir sitzen im Wohnzimmer."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "woonkamers",
+   "rank": 3863
+  },
+  {
+   "id": "w-3906",
+   "nl": "scheren",
+   "de": "rasieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij scheert zich elke ochtend.",
+     "de": "Er rasiert sich jeden Morgen."
+    }
+   ],
+   "lesson": "l-0266",
+   "rank": 3906
+  },
+  {
+   "id": "w-4113",
+   "nl": "wc",
+   "de": "die Toilette, das WC",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Waar is de wc?",
+     "de": "Wo ist die Toilette?"
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "wc's",
+   "rank": 4113
+  },
+  {
+   "id": "w-4147",
+   "nl": "taxi",
+   "de": "das Taxi",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We nemen een taxi naar het station.",
+     "de": "Wir nehmen ein Taxi zum Bahnhof."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "taxi's",
+   "rank": 4147
+  },
+  {
+   "id": "w-4190",
+   "nl": "wond",
+   "de": "die Wunde",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De wond doet nog pijn.",
+     "de": "Die Wunde tut noch weh."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "wonden",
+   "rank": 4190
+  },
+  {
+   "id": "w-4229",
+   "nl": "hartelijk",
+   "de": "herzlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hartelijk dank voor de bloemen!",
+     "de": "Herzlichen Dank für die Blumen!"
+    }
+   ],
+   "lesson": "l-0266",
+   "rank": 4229
+  },
+  {
+   "id": "w-4250",
+   "nl": "bel",
+   "de": "die Klingel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik hoor de bel.",
+     "de": "Ich höre die Klingel."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "bellen",
+   "rank": 4250
+  },
+  {
+   "id": "w-4283",
+   "nl": "long",
+   "de": "die Lunge",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Roken is slecht voor je longen.",
+     "de": "Rauchen ist schlecht für deine Lunge."
+    }
+   ],
+   "lesson": "l-0266",
+   "plural": "longen",
+   "rank": 4283
+  },
+  {
+   "id": "w-4348",
+   "nl": "dal",
+   "de": "das Tal",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Het dorp ligt in een dal.",
+     "de": "Das Dorf liegt in einem Tal."
+    }
+   ],
+   "lesson": "l-0267",
+   "plural": "dalen",
+   "rank": 4348
+  },
+  {
+   "id": "w-4385",
+   "nl": "handtas",
+   "de": "die Handtasche",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Haar sleutels zitten in haar handtas.",
+     "de": "Ihre Schlüssel sind in ihrer Handtasche."
+    }
+   ],
+   "lesson": "l-0267",
+   "plural": "handtassen",
+   "rank": 4385
+  },
+  {
+   "id": "w-4390",
+   "nl": "dopen",
+   "de": "taufen; eintauchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij doopt zijn koekje in de thee.",
+     "de": "Er tunkt seinen Keks in den Tee."
+    }
+   ],
+   "lesson": "l-0267",
+   "rank": 4390
+  },
+  {
+   "id": "w-4544",
+   "nl": "boter",
+   "de": "die Butter",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Wil je boter op je brood?",
+     "de": "Möchtest du Butter auf dein Brot?"
+    }
+   ],
+   "lesson": "l-0267",
+   "rank": 4544
+  },
+  {
+   "id": "w-4698",
+   "nl": "horloge",
+   "de": "die Armbanduhr",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Mijn horloge loopt achter.",
+     "de": "Meine Uhr geht nach."
+    }
+   ],
+   "lesson": "l-0267",
+   "plural": "horloges",
+   "rank": 4698
+  },
+  {
+   "id": "w-4774",
+   "nl": "opbellen",
+   "de": "anrufen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik bel je morgen op.",
+     "de": "Ich rufe dich morgen an."
+    }
+   ],
+   "lesson": "l-0267",
+   "rank": 4774
+  },
+  {
+   "id": "w-4852",
+   "nl": "dapper",
+   "de": "tapfer, mutig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Het kind was heel dapper.",
+     "de": "Das Kind war sehr tapfer."
+    }
+   ],
+   "lesson": "l-0267",
+   "rank": 4852
+  },
+  {
+   "id": "w-4881",
+   "nl": "oven",
+   "de": "der Ofen, der Backofen",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Het brood staat in de oven.",
+     "de": "Das Brot ist im Ofen."
+    }
+   ],
+   "lesson": "l-0267",
+   "plural": "ovens",
+   "rank": 4881
+  },
+  {
+   "id": "w-4898",
+   "nl": "pardon",
+   "de": "Verzeihung, Entschuldigung",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Pardon, mag ik er even langs?",
+     "de": "Verzeihung, darf ich mal vorbei?"
+    }
+   ],
+   "lesson": "l-0267",
+   "rank": 4898
+  },
+  {
+   "id": "w-4930",
+   "nl": "ui",
+   "de": "die Zwiebel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Snijd eerst de ui.",
+     "de": "Schneide zuerst die Zwiebel."
+    }
+   ],
+   "lesson": "l-0267",
+   "plural": "uien",
+   "rank": 4930
+  },
+  {
+   "id": "w-4932",
+   "nl": "map",
+   "de": "die Mappe, der Ordner",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De papieren zitten in de blauwe map.",
+     "de": "Die Papiere sind in der blauen Mappe."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "mappen",
+   "rank": 4932
+  },
+  {
+   "id": "w-4954",
+   "nl": "sla",
+   "de": "der Salat",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik eet sla bij het avondeten.",
+     "de": "Ich esse Salat zum Abendessen."
+    }
+   ],
+   "lesson": "l-0268",
+   "rank": 4954
+  },
+  {
+   "id": "w-4967",
+   "nl": "tandarts",
+   "de": "der Zahnarzt",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik moet morgen naar de tandarts.",
+     "de": "Ich muss morgen zum Zahnarzt."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "tandartsen",
+   "rank": 4967
+  },
+  {
+   "id": "w-5075",
+   "nl": "bladeren",
+   "de": "blättern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ze bladert door een tijdschrift.",
+     "de": "Sie blättert in einer Zeitschrift."
+    }
+   ],
+   "lesson": "l-0268",
+   "rank": 5075
+  },
+  {
+   "id": "w-4801",
+   "nl": "elegant",
+   "de": "elegant",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ze draagt een elegante jurk.",
+     "de": "Sie trägt ein elegantes Kleid."
+    }
+   ],
+   "lesson": "l-0268",
+   "rank": 4801
+  },
+  {
+   "id": "w-4200",
+   "nl": "proper",
+   "de": "sauber",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "De keuken is weer proper.",
+     "de": "Die Küche ist wieder sauber."
+    }
+   ],
+   "lesson": "l-0268",
+   "rank": 4200
+  },
+  {
+   "id": "w-2996",
+   "nl": "gram",
+   "de": "das Gramm",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Doe er honderd gram suiker in.",
+     "de": "Gib hundert Gramm Zucker dazu."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "grammen",
+   "rank": 2996
+  },
+  {
+   "id": "w-1495",
+   "nl": "acteur",
+   "de": "der Schauspieler",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Hij is een bekende acteur.",
+     "de": "Er ist ein bekannter Schauspieler."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "acteurs",
+   "rank": 1495
+  },
+  {
+   "id": "w-6401",
+   "nl": "danser",
+   "de": "der Tänzer",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De dansers oefenen elke dag.",
+     "de": "Die Tänzer üben jeden Tag."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "dansers"
+  },
+  {
+   "id": "w-6402",
+   "nl": "bezem",
+   "de": "der Besen",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Pak de bezem en veeg de vloer.",
+     "de": "Nimm den Besen und feg den Boden."
+    }
+   ],
+   "lesson": "l-0268",
+   "plural": "bezems"
+  },
+  {
+   "id": "w-4866",
+   "nl": "kapper",
+   "de": "der Friseur",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik ga zaterdag naar de kapper.",
+     "de": "Ich gehe am Samstag zum Friseur."
+    }
+   ],
+   "lesson": "l-0269",
+   "plural": "kappers",
+   "rank": 4866
+  },
+  {
+   "id": "w-6403",
+   "nl": "paraplu",
+   "de": "der Regenschirm",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Neem een paraplu mee, het gaat regenen.",
+     "de": "Nimm einen Regenschirm mit, es wird regnen."
+    }
+   ],
+   "lesson": "l-0269",
+   "plural": "paraplu's"
+  },
+  {
+   "id": "w-6404",
+   "nl": "slagerij",
+   "de": "die Metzgerei",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Het vlees komt van de slagerij.",
+     "de": "Das Fleisch kommt aus der Metzgerei."
+    }
+   ],
+   "lesson": "l-0269",
+   "plural": "slagerijen"
+  },
+  {
+   "id": "w-6405",
+   "nl": "kopje",
+   "de": "die Tasse",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Wil je een kopje koffie?",
+     "de": "Möchtest du eine Tasse Kaffee?"
+    }
+   ],
+   "lesson": "l-0269",
+   "plural": "kopjes"
+  },
+  {
+   "id": "w-6406",
+   "nl": "niezen",
+   "de": "niesen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik moet steeds niezen.",
+     "de": "Ich muss ständig niesen."
+    }
+   ],
+   "lesson": "l-0269"
+  },
+  {
+   "id": "w-6407",
+   "nl": "vriezen",
+   "de": "frieren (Frost)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Vannacht heeft het gevroren.",
+     "de": "Heute Nacht hat es gefroren."
+    }
+   ],
+   "lesson": "l-0269"
+  },
+  {
+   "id": "w-6408",
+   "nl": "zich haasten",
+   "de": "sich beeilen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "We moeten ons haasten.",
+     "de": "Wir müssen uns beeilen."
+    }
+   ],
+   "lesson": "l-0269"
+  },
+  {
+   "id": "w-6409",
+   "nl": "verwend",
+   "de": "verwöhnt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Het is een verwend kind.",
+     "de": "Es ist ein verwöhntes Kind."
+    }
+   ],
+   "lesson": "l-0269"
+  },
+  {
+   "id": "w-6410",
+   "nl": "wollen",
+   "de": "aus Wolle, wollen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik draag wollen sokken.",
+     "de": "Ich trage Wollsocken."
+    }
+   ],
+   "lesson": "l-0269"
+  },
+  {
+   "id": "w-4773",
+   "nl": "sok",
+   "de": "die Socke",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Waar is mijn andere sok?",
+     "de": "Wo ist meine andere Socke?"
+    }
+   ],
+   "lesson": "l-0269",
+   "plural": "sokken",
+   "rank": 4773
+  },
+  {
+   "id": "w-3614",
+   "nl": "dijk",
+   "de": "der Deich",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We fietsen over de dijk.",
+     "de": "Wir fahren auf dem Deich Rad."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "dijken",
+   "rank": 3614
+  },
+  {
+   "id": "w-5002",
+   "nl": "lepel",
+   "de": "der Löffel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik eet soep met een lepel.",
+     "de": "Ich esse Suppe mit einem Löffel."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "lepels",
+   "rank": 5002
+  },
+  {
+   "id": "w-6411",
+   "nl": "schaar",
+   "de": "die Schere",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Mag ik de schaar even?",
+     "de": "Kann ich mal die Schere haben?"
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "scharen"
+  },
+  {
+   "id": "w-3782",
+   "nl": "bakker",
+   "de": "der Bäcker",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De bakker begint om vijf uur.",
+     "de": "Der Bäcker fängt um fünf Uhr an."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "bakkers",
+   "rank": 3782
+  },
+  {
+   "id": "w-6412",
+   "nl": "slager",
+   "de": "der Metzger",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik koop worst bij de slager.",
+     "de": "Ich kaufe Wurst beim Metzger."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "slagers"
+  },
+  {
+   "id": "w-2779",
+   "nl": "garage",
+   "de": "die Garage, die Werkstatt",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Mijn auto staat in de garage.",
+     "de": "Mein Auto ist in der Werkstatt."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "garages",
+   "rank": 2779
+  },
+  {
+   "id": "w-2792",
+   "nl": "neef",
+   "de": "der Neffe; der Cousin",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Mijn neef woont in Gent.",
+     "de": "Mein Cousin wohnt in Gent."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "neven",
+   "rank": 2792
+  },
+  {
+   "id": "w-3641",
+   "nl": "nicht",
+   "de": "die Nichte; die Cousine",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Mijn nicht is vijf jaar.",
+     "de": "Meine Nichte ist fünf Jahre alt."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "nichten",
+   "rank": 3641
+  },
+  {
+   "id": "w-3945",
+   "nl": "opa",
+   "de": "der Opa",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Opa vertelt een verhaal.",
+     "de": "Opa erzählt eine Geschichte."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "opa's",
+   "rank": 3945
+  },
+  {
+   "id": "w-3111",
+   "nl": "oma",
+   "de": "die Oma",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We gaan zondag naar oma.",
+     "de": "Wir gehen am Sonntag zu Oma."
+    }
+   ],
+   "lesson": "l-0270",
+   "plural": "oma's",
+   "rank": 3111
+  },
+  {
+   "id": "w-2694",
+   "nl": "kip",
+   "de": "das Huhn, das Hähnchen",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We eten vanavond kip.",
+     "de": "Wir essen heute Abend Hähnchen."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "kippen",
+   "rank": 2694
+  },
+  {
+   "id": "w-4227",
+   "nl": "varken",
+   "de": "das Schwein",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Het varken ligt in de modder.",
+     "de": "Das Schwein liegt im Schlamm."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "varkens",
+   "rank": 4227
+  },
+  {
+   "id": "w-3649",
+   "nl": "schaap",
+   "de": "das Schaf",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Op de dijk staan schapen.",
+     "de": "Auf dem Deich stehen Schafe."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "schapen",
+   "rank": 3649
+  },
+  {
+   "id": "w-3771",
+   "nl": "muis",
+   "de": "die Maus",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De kat vangt een muis.",
+     "de": "Die Katze fängt eine Maus."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "muizen",
+   "rank": 3771
+  },
+  {
+   "id": "w-3120",
+   "nl": "appel",
+   "de": "der Apfel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik eet elke dag een appel.",
+     "de": "Ich esse jeden Tag einen Apfel."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "appels",
+   "rank": 3120
+  },
+  {
+   "id": "w-6413",
+   "nl": "peer",
+   "de": "die Birne",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Deze peer is heel zoet.",
+     "de": "Diese Birne ist sehr süß."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "peren"
+  },
+  {
+   "id": "w-6414",
+   "nl": "banaan",
+   "de": "die Banane",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Een banaan is gezond.",
+     "de": "Eine Banane ist gesund."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "bananen"
+  },
+  {
+   "id": "w-3896",
+   "nl": "aardappel",
+   "de": "die Kartoffel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "We eten aardappelen met groente.",
+     "de": "Wir essen Kartoffeln mit Gemüse."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "aardappelen",
+   "rank": 3896
+  },
+  {
+   "id": "w-4904",
+   "nl": "tomaat",
+   "de": "die Tomate",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Snijd de tomaten in stukjes.",
+     "de": "Schneide die Tomaten in kleine Stücke."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "tomaten",
+   "rank": 4904
+  },
+  {
+   "id": "w-6415",
+   "nl": "sap",
+   "de": "der Saft",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Ik drink een glas sap.",
+     "de": "Ich trinke ein Glas Saft."
+    }
+   ],
+   "lesson": "l-0271",
+   "plural": "sappen"
+  },
+  {
+   "id": "w-3738",
+   "nl": "zout",
+   "de": "das Salz",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Mag ik het zout even?",
+     "de": "Kann ich mal das Salz haben?"
+    }
+   ],
+   "lesson": "l-0272",
+   "rank": 3738
+  },
+  {
+   "id": "w-6416",
+   "nl": "peper",
+   "de": "der Pfeffer",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Doe er een beetje peper in.",
+     "de": "Gib ein bisschen Pfeffer dazu."
+    }
+   ],
+   "lesson": "l-0272"
+  },
+  {
+   "id": "w-3949",
+   "nl": "soep",
+   "de": "die Suppe",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De soep is nog heet.",
+     "de": "Die Suppe ist noch heiß."
+    }
+   ],
+   "lesson": "l-0272",
+   "plural": "soepen",
+   "rank": 3949
+  },
+  {
+   "id": "w-3439",
+   "nl": "ontbijt",
+   "de": "das Frühstück",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Het ontbijt staat klaar.",
+     "de": "Das Frühstück ist fertig."
+    }
+   ],
+   "lesson": "l-0272",
+   "rank": 3439
+  },
+  {
+   "id": "w-4630",
+   "nl": "lunch",
+   "de": "das Mittagessen",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Wat eten we als lunch?",
+     "de": "Was essen wir zu Mittag?"
+    }
+   ],
+   "lesson": "l-0272",
+   "plural": "lunches",
+   "rank": 4630
+  },
+  {
+   "id": "w-4856",
+   "nl": "diner",
+   "de": "das Abendessen (festlich)",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "We zijn uitgenodigd voor een diner.",
+     "de": "Wir sind zu einem Abendessen eingeladen."
+    }
+   ],
+   "lesson": "l-0272",
+   "plural": "diners",
+   "rank": 4856
+  },
+  {
+   "id": "w-6417",
+   "nl": "avondeten",
+   "de": "das Abendessen",
+   "pos": "noun",
+   "article": "het",
+   "examples": [
+    {
+     "nl": "Het avondeten is om zes uur.",
+     "de": "Das Abendessen ist um sechs Uhr."
+    }
+   ],
+   "lesson": "l-0272"
+  },
+  {
+   "id": "w-6418",
+   "nl": "last hebben van",
+   "de": "gestört werden durch, Probleme haben mit",
+   "pos": "vprep",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Wij hadden last van het lawaai.",
+     "de": "Der Lärm hat uns gestört."
+    }
+   ],
+   "lesson": "l-0272",
+   "prep": "van",
+   "reflexive": "nein",
+   "level": "basis",
+   "expr": true
+  },
+  {
+   "id": "w-6419",
+   "nl": "feliciteren met",
+   "de": "gratulieren zu",
+   "pos": "vprep",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik feliciteer je met je verjaardag.",
+     "de": "Ich gratuliere dir zum Geburtstag."
+    }
+   ],
+   "lesson": "l-0272",
+   "prep": "met",
+   "reflexive": "nein",
+   "level": "basis"
+  },
+  {
+   "id": "w-4008",
+   "nl": "meevallen",
+   "de": "besser sein als erwartet",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Het examen viel mee.",
+     "de": "Die Prüfung war leichter als erwartet."
+    }
+   ],
+   "lesson": "l-0272",
+   "rank": 4008
+  },
+  {
+   "id": "w-3902",
+   "nl": "tegenvallen",
+   "de": "enttäuschen, schlechter sein als erwartet",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Het feest is ons erg tegengevallen.",
+     "de": "Das Fest hat uns sehr enttäuscht."
+    }
+   ],
+   "lesson": "l-0273",
+   "rank": 3902
+  },
+  {
+   "id": "w-2292",
+   "nl": "lenen",
+   "de": "leihen, ausleihen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij leent zijn boek aan haar.",
+     "de": "Er leiht ihr sein Buch."
+    }
+   ],
+   "lesson": "l-0273",
+   "rank": 2292
+  },
+  {
+   "id": "w-6420",
+   "nl": "dichtdoen",
+   "de": "zumachen, schließen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik doe de deur dicht.",
+     "de": "Ich mache die Tür zu."
+    }
+   ],
+   "lesson": "l-0273"
+  },
+  {
+   "id": "w-5037",
+   "nl": "opendoen",
+   "de": "aufmachen, öffnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij doet het raam open.",
+     "de": "Er macht das Fenster auf."
+    }
+   ],
+   "lesson": "l-0273",
+   "rank": 5037
+  },
+  {
+   "id": "w-3245",
+   "nl": "jarig",
+   "de": "Geburtstag haben (jarig zijn)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij is morgen jarig.",
+     "de": "Er hat morgen Geburtstag."
+    }
+   ],
+   "lesson": "l-0273",
+   "rank": 3245
+  },
+  {
+   "id": "w-5024",
+   "nl": "dorst",
+   "de": "der Durst",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Ik heb dorst.",
+     "de": "Ich habe Durst."
+    }
+   ],
+   "lesson": "l-0273",
+   "rank": 5024
+  },
+  {
+   "id": "w-5014",
+   "nl": "vork",
+   "de": "die Gabel",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "Netjes eten doe je met mes en vork.",
+     "de": "Ordentlich isst man mit Messer und Gabel."
+    }
+   ],
+   "lesson": "l-0273",
+   "plural": "vorken",
+   "rank": 5014
+  },
+  {
+   "id": "w-6421",
+   "nl": "lerares",
+   "de": "die Lehrerin",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De lerares legt de les uit.",
+     "de": "Die Lehrerin erklärt die Lektion."
+    }
+   ],
+   "lesson": "l-0273",
+   "plural": "leraressen"
+  },
+  {
+   "id": "w-2507",
+   "nl": "zangeres",
+   "de": "die Sängerin",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "De zangeres zingt een mooi lied.",
+     "de": "Die Sängerin singt ein schönes Lied."
+    }
+   ],
+   "lesson": "l-0273",
+   "plural": "zangeressen",
+   "rank": 2507
+  },
+  {
+   "id": "w-6422",
+   "nl": "olifant",
+   "de": "der Elefant",
+   "pos": "noun",
+   "article": "de",
+   "examples": [
+    {
+     "nl": "In de dierentuin zien we een olifant.",
+     "de": "Im Zoo sehen wir einen Elefanten."
+    }
+   ],
+   "lesson": "l-0273",
+   "plural": "olifanten"
+  },
+  {
+   "id": "w-6423",
+   "nl": "gelijk hebben",
+   "de": "recht haben",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "U hebt gelijk.",
+     "de": "Sie haben recht."
+    }
+   ],
+   "lesson": "l-0274"
+  },
+  {
+   "id": "w-6424",
+   "nl": "het druk hebben",
+   "de": "viel zu tun haben",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Wij hebben het druk op kantoor.",
+     "de": "Wir haben im Büro viel zu tun."
+    }
+   ],
+   "lesson": "l-0274"
+  },
+  {
+   "id": "w-6425",
+   "nl": "het koud hebben",
+   "de": "frieren, (mir ist) kalt",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik heb het koud.",
+     "de": "Mir ist kalt."
+    }
+   ],
+   "lesson": "l-0274"
+  },
+  {
+   "id": "w-6426",
+   "nl": "slaap hebben",
+   "de": "müde sein",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Ik heb slaap.",
+     "de": "Ich bin müde."
+    }
+   ],
+   "lesson": "l-0274"
+  },
+  {
+   "id": "w-6427",
+   "nl": "van plan zijn",
+   "de": "vorhaben",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Hij is van plan om ons te bezoeken.",
+     "de": "Er hat vor, uns zu besuchen."
+    }
+   ],
+   "lesson": "l-0274"
+  },
+  {
+   "id": "w-6428",
+   "nl": "pijn doen",
+   "de": "wehtun",
+   "pos": "other",
+   "article": null,
+   "examples": [
+    {
+     "nl": "Dat doet pijn.",
+     "de": "Das tut weh."
+    }
+   ],
+   "lesson": "l-0274"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-5001",
+   "nl": "Het spijt me.",
+   "de": "Es tut mir leid.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5002",
+   "nl": "Niet te danken.",
+   "de": "Gern geschehen.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5003",
+   "nl": "Smakelijk eten!",
+   "de": "Guten Appetit!",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5004",
+   "nl": "Neemt u mij niet kwalijk.",
+   "de": "Entschuldigen Sie bitte.",
+   "category": "Höflichkeit",
+   "hint": "formell (u)",
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5005",
+   "nl": "Wel gefeliciteerd!",
+   "de": "Herzlichen Glückwunsch!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5006",
+   "nl": "Dat hoeft niet.",
+   "de": "Das ist nicht nötig.",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5007",
+   "nl": "Het geeft niet.",
+   "de": "Das macht nichts.",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5008",
+   "nl": "Ik heb het erg druk.",
+   "de": "Ich habe sehr viel zu tun.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5009",
+   "nl": "Wie is er aan de beurt?",
+   "de": "Wer ist an der Reihe?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0260"
+  },
+  {
+   "id": "s-5010",
+   "nl": "Waar komt u vandaan?",
+   "de": "Woher kommen Sie?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": "formell (u)",
+   "lesson": "l-0260"
+  }
+ ]
+}

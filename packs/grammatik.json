@@ -1,6 +1,6 @@
 {
  "id": "grammatik",
- "title": "Grammatik: Zeiten und Präpositionen",
+ "title": "Grammatik: Zeiten, Präpositionen und Erklärungen",
  "description": "Gepflegte Verbformen für den Zeiten-Trainer und Lückensätze für den Präpositionstrainer.",
  "lessons": [],
  "tenses": [
@@ -2597,6 +2597,1849 @@
    "nl": "De kinderen lopen ___ elkaar.",
    "answer": "achter",
    "de": "Die Kinder gehen hintereinander."
+  }
+ ],
+ "guides": [
+  {
+   "id": "dehet",
+   "title": "De oder het?",
+   "short": "Welcher bestimmte Artikel passt",
+   "group": "Artikel & Nomen",
+   "practice": "dehet",
+   "source": "Essential Dutch Grammar, S. 16–17",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Im Niederländischen gibt es zwei bestimmte Artikel: **de** und **het**. In der Mehrzahl heißt es **immer de**. Der unbestimmte Artikel ist für alle Wörter gleich: **een** (ein, eine)."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Früher hatte das Niederländische wie das Deutsche drei Geschlechter. Männlich und weiblich sind zu einer Gruppe verschmolzen – sie bekommt **de**. Sächliche Wörter bekommen **het**. Deshalb spricht man einfach von *de-Wörtern* und *het-Wörtern*."
+      },
+      {
+       "p": "Etwa zwei Drittel aller Nomen sind de-Wörter. Das deutsche Geschlecht hilft nur manchmal: *das Haus* → **het huis**, aber *das Auto* → **de auto**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Einzahl",
+         "Mehrzahl"
+        ],
+        "rows": [
+         [
+          "de-Wort",
+          "de man, een man",
+          "de mannen"
+         ],
+         [
+          "het-Wort",
+          "het huis, een huis",
+          "de huizen"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann ist das wichtig?",
+     "blocks": [
+      {
+       "list": [
+        "Vor jedem Nomen in der Einzahl: *de tafel, het boek*.",
+        "Der Artikel entscheidet auch über **dit/deze** und **dat/die**: *dit huis, deze man*.",
+        "Er entscheidet über die Endung von Adjektiven: *een groot huis* (het-Wort, ohne -e), aber *een grote tafel* (de-Wort)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "de man",
+         "de": "der Mann"
+        },
+        {
+         "nl": "de vrouw",
+         "de": "die Frau"
+        },
+        {
+         "nl": "de auto",
+         "de": "das Auto"
+        },
+        {
+         "nl": "het huis",
+         "de": "das Haus"
+        },
+        {
+         "nl": "het kind",
+         "de": "das Kind"
+        },
+        {
+         "nl": "het meisje",
+         "de": "das Mädchen"
+        },
+        {
+         "nl": "de huizen",
+         "de": "die Häuser (Mehrzahl: immer de)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Regeln, die helfen",
+     "blocks": [
+      {
+       "list": [
+        "**Immer het:** Verkleinerungen auf **-je** – auch wenn das Grundwort ein de-Wort ist: *de stoel* → **het stoeltje**.",
+        "**Immer het:** Infinitive als Nomen: **het eten**, **het leven**. Ebenso Wörter auf **-isme** (*het socialisme*), **-ment** (*het moment*) und **-um** (*het museum*; Ausnahme: *de datum*).",
+        "**Immer de:** Wörter auf **-heid**, **-ing**, **-teit**, **-tie** und **-ij**: *de vrijheid, de woning, de kwaliteit, de situatie, de bakkerij*.",
+        "**Meistens de:** Personen und Berufe: *de leraar, de student, de directeur*. Ausnahmen: **het kind**, **het meisje** (Verkleinerung!).",
+        "Einige Wörter gibt es mit beiden Artikeln und verschiedener Bedeutung: **het bos** (der Wald) – **de bos** (der Strauß)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*het auto*",
+         "right": "**de auto**",
+         "why": "Das deutsche „das“ führt hier in die Irre."
+        },
+        {
+         "wrong": "*de meisje*",
+         "right": "**het meisje**",
+         "why": "Verkleinerungen auf -je sind immer het, auch bei Personen."
+        },
+        {
+         "wrong": "*het huizen*",
+         "right": "**de huizen**",
+         "why": "In der Mehrzahl gibt es nur de."
+        },
+        {
+         "wrong": "*de stoeltje*",
+         "right": "**het stoeltje**",
+         "why": "Die Verkleinerung macht aus jedem de-Wort ein het-Wort."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Lerne jedes Nomen zusammen mit seinem Artikel – nie das Wort allein. Wenn du raten musst: **de** ist die bessere Wette. Und: Verkleinerung = het, Mehrzahl = de."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ditdeze",
+   "title": "Dit, deze, dat, die",
+   "short": "dieses, diese – und das da",
+   "group": "Artikel & Nomen",
+   "practice": "ditdeze",
+   "source": "Essential Dutch Grammar, S. 34–35",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**dit** (dieses) steht nur vor **het-Wörtern in der Einzahl**. Vor **de-Wörtern** und vor **allen Mehrzahl-Wörtern** steht **deze** (diese/dieser). Für „das da / jenes“ gilt dasselbe mit **dat** und **die**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "hier (dies)",
+         "dort (das da)"
+        ],
+        "rows": [
+         [
+          "het-Wort, Einzahl",
+          "dit huis",
+          "dat huis"
+         ],
+         [
+          "de-Wort, Einzahl",
+          "deze man",
+          "die man"
+         ],
+         [
+          "Mehrzahl",
+          "deze huizen, deze mannen",
+          "die huizen, die mannen"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Es ist dieselbe Logik wie bei de und het: Das **-t** in *dit* und *dat* gehört zu **het**. Alles, was sonst **de** bekommt – de-Wörter und die Mehrzahl –, bekommt die Form auf **-e**: *deze*, *die*."
+      },
+      {
+       "p": "Du musst also zuerst wissen, ob das Wort ein de- oder ein het-Wort ist und ob es in der Einzahl oder Mehrzahl steht."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man das?",
+     "blocks": [
+      {
+       "list": [
+        "**dit/deze** für Dinge in deiner Nähe, **dat/die** für Dinge weiter weg oder schon Bekanntes.",
+        "Allein, ohne Nomen, steht dieselbe Form, die das Nomen hätte: *Deze boeken zijn duurder dan die.* (Diese Bücher sind teurer als die da.)",
+        "Zum Vorstellen und Zeigen benutzt man **dit** und **dat** – egal, um welches Wort es geht: *Dit is mijn broer. Dat zijn mijn ouders.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "dit boek",
+         "de": "dieses Buch"
+        },
+        {
+         "nl": "deze boeken",
+         "de": "diese Bücher"
+        },
+        {
+         "nl": "deze tafel",
+         "de": "dieser Tisch"
+        },
+        {
+         "nl": "die stoel",
+         "de": "der Stuhl da"
+        },
+        {
+         "nl": "dat huis is oud",
+         "de": "das Haus da ist alt"
+        },
+        {
+         "nl": "Dit is een tijdschrift.",
+         "de": "Das ist eine Zeitschrift."
+        },
+        {
+         "nl": "Dit zijn tijdschriften.",
+         "de": "Das sind Zeitschriften."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen und Besonderheiten",
+     "blocks": [
+      {
+       "list": [
+        "Bei **Dit is / Dat is / Dit zijn / Dat zijn** (vorstellen, zeigen) immer dit/dat – auch bei de-Wörtern und in der Mehrzahl.",
+        "Verkleinerungen sind het-Wörter: *deze stoel*, aber **dit stoeltje**.",
+        "Wörter, die es nur in der Mehrzahl gibt (*de kleren*), bekommen **deze/die**."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*dit man*",
+         "right": "**deze man**",
+         "why": "man ist ein de-Wort."
+        },
+        {
+         "wrong": "*dit huizen*",
+         "right": "**deze huizen**",
+         "why": "In der Mehrzahl immer deze – auch bei het-Wörtern."
+        },
+        {
+         "wrong": "*Deze is mijn zus.*",
+         "right": "**Dit is mijn zus.**",
+         "why": "Beim Vorstellen heißt es immer dit/dat."
+        },
+        {
+         "wrong": "*die boek*",
+         "right": "**dat boek**",
+         "why": "boek ist ein het-Wort."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "**dit** und **dat** gibt es nur bei het-Wörtern in der Einzahl (und bei „Dit is … / Dat is …“). In allen anderen Fällen: **deze** und **die**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mehrzahl",
+   "title": "Die Mehrzahl",
+   "short": "Plural mit -en und -s",
+   "group": "Artikel & Nomen",
+   "practice": "ditdeze",
+   "source": "Essential Dutch Grammar, S. 18–20",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die meisten Nomen bilden die Mehrzahl mit **-en**, viele andere mit **-s**. Der Artikel in der Mehrzahl ist immer **de**."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "**-en** ist die häufigste Endung: *het woord – de woorden, de hand – de handen*.",
+        "**-s** bekommen vor allem Wörter auf unbetontes **-el, -em, -en, -er** und alle Verkleinerungen auf **-je**: *de tafel – de tafels, de jongen – de jongens, het meisje – de meisjes*.",
+        "Wörter auf **-a, -i, -o, -u, -y** bekommen **'s** mit Apostroph: *de auto – de auto's, de foto – de foto's*.",
+        "Die Rechtschreibung passt sich an: *de boom – de bomen* (ein o genügt in offener Silbe), *de man – de mannen* (n verdoppelt), *het huis – de huizen* (s wird z), *de brief – de brieven* (f wird v)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "de dag – de dagen",
+         "de": "der Tag – die Tage"
+        },
+        {
+         "nl": "het boek – de boeken",
+         "de": "das Buch – die Bücher"
+        },
+        {
+         "nl": "de fiets – de fietsen",
+         "de": "das Fahrrad – die Fahrräder"
+        },
+        {
+         "nl": "de tafel – de tafels",
+         "de": "der Tisch – die Tische"
+        },
+        {
+         "nl": "de euro – de euro's",
+         "de": "der Euro – die Euro"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen",
+     "blocks": [
+      {
+       "list": [
+        "**-eren:** *het kind – de kinderen, het ei – de eieren, het lied – de liederen*.",
+        "**Vokalwechsel:** *de stad – de steden, het schip – de schepen, het lid – de leden*.",
+        "**Kurzer Vokal wird lang:** *de dag – de dagen, de weg – de wegen, het glas – de glazen*.",
+        "**Maße und Mengen** bleiben in der Einzahl: *vijf jaar, tien meter, twee kilo*.",
+        "Lateinische Wörter: *het museum – de musea* oder *de museums*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*de kinden*",
+         "right": "**de kinderen**",
+         "why": "kind gehört zu den -eren-Wörtern."
+        },
+        {
+         "wrong": "*de autos*",
+         "right": "**de auto's**",
+         "why": "Nach Vokal steht ein Apostroph."
+        },
+        {
+         "wrong": "*vijf jaren*",
+         "right": "**vijf jaar**",
+         "why": "Bei Zahlen und Maßen bleibt die Einzahl."
+        },
+        {
+         "wrong": "*de boomen*",
+         "right": "**de bomen**",
+         "why": "In offener Silbe reicht ein Vokal."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Im Zweifel **-en**. Endet das Wort auf **-el, -em, -en, -er** oder **-je**, nimm **-s**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prep",
+   "title": "Präpositionen",
+   "short": "in, op, aan, naar, om …",
+   "group": "Präpositionen",
+   "practice": "prep",
+   "source": "Essential Dutch Grammar, S. 71–73",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Präpositionen stehen vor einem Nomen oder Pronomen und zeigen Ort, Richtung, Zeit oder einen Zusammenhang. Das Nomen danach verändert sich **nicht** – es gibt keine Fälle wie im Deutschen. Pronomen stehen in der Objektform: *met mij* (mit mir), *achter hem* (hinter ihm)."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Weil es keine Fälle gibt, ist *in de stad* sowohl „in der Stadt“ als auch „in die Stadt“. Die Richtung drückt man meist mit **naar** aus: *Ik ga naar de stad.*"
+      },
+      {
+       "p": "Viele Präpositionen entsprechen dem Deutschen. Die Unterschiede liegen vor allem bei Zeitangaben und festen Wendungen:"
+      },
+      {
+       "table": {
+        "head": [
+         "Wofür",
+         "Präposition",
+         "Beispiel"
+        ],
+        "rows": [
+         [
+          "Uhrzeit",
+          "om",
+          "om vijf uur"
+         ],
+         [
+          "Wochentag, Datum",
+          "op",
+          "op maandag, op 3 mei"
+         ],
+         [
+          "Monat, Jahr, Jahreszeit",
+          "in",
+          "in juni, in 2024, in de zomer"
+         ],
+         [
+          "Richtung, Ziel",
+          "naar",
+          "naar Amsterdam, naar huis"
+         ],
+         [
+          "bei jemandem / einem Ort",
+          "bij",
+          "bij mij thuis, bij de bakker"
+         ],
+         [
+          "Verkehrsmittel",
+          "met",
+          "met de trein, met de fiets"
+         ],
+         [
+          "seit (mit Gegenwart!)",
+          "sinds / al",
+          "sinds 2020, al twee jaar"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man welche?",
+     "blocks": [
+      {
+       "list": [
+        "**op** = auf, aber auch: *op school, op het werk, op het station, op vakantie*.",
+        "**aan** = an: *aan de muur, aan tafel*.",
+        "**uit** = aus, **van** = von, **voor** = für oder vor, **tot** = bis (*tot morgen*), **zonder** = ohne.",
+        "Für Sachen statt „damit, darauf, daran“: **er/daar + Präposition**: *ermee, daarop, eraan*. Aus **met** wird dabei **mee**, aus **tot** wird **toe**."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik woon in Amsterdam.",
+         "de": "Ich wohne in Amsterdam."
+        },
+        {
+         "nl": "We gaan naar Utrecht.",
+         "de": "Wir fahren nach Utrecht."
+        },
+        {
+         "nl": "De film begint om acht uur.",
+         "de": "Der Film beginnt um acht Uhr."
+        },
+        {
+         "nl": "Ik kom op dinsdag.",
+         "de": "Ich komme am Dienstag."
+        },
+        {
+         "nl": "Hij werkt bij een bank.",
+         "de": "Er arbeitet bei einer Bank."
+        },
+        {
+         "nl": "Ik ga met de trein.",
+         "de": "Ich fahre mit dem Zug."
+        },
+        {
+         "nl": "Ik woon hier al twee jaar.",
+         "de": "Ich wohne seit zwei Jahren hier."
+        },
+        {
+         "nl": "Daar heb ik niet aan gedacht.",
+         "de": "Daran habe ich nicht gedacht."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Besonderheiten",
+     "blocks": [
+      {
+       "list": [
+        "**er/daar statt Pronomen bei Sachen:** nicht *met het*, sondern **ermee** (damit): *Ik schrijf ermee.* Bei Personen bleibt das Pronomen: *met hem*.",
+        "**Fragen:** *waar + Präposition*: **Waaraan denk je?** (Woran denkst du?) – oft getrennt: *Waar denk je aan?*",
+        "**Seit:** Was noch andauert, steht in der **Gegenwart**: *Ik woon hier sinds 2020.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*in maandag*",
+         "right": "**op maandag**",
+         "why": "Wochentage mit op."
+        },
+        {
+         "wrong": "*op vijf uur*",
+         "right": "**om vijf uur**",
+         "why": "Uhrzeiten mit om."
+        },
+        {
+         "wrong": "*Ik ga in Amsterdam.*",
+         "right": "**Ik ga naar Amsterdam.**",
+         "why": "Richtung/Ziel mit naar."
+        },
+        {
+         "wrong": "*Ik schrijf met het.*",
+         "right": "**Ik schrijf ermee.**",
+         "why": "Bei Sachen er + Präposition, met wird mee."
+        },
+        {
+         "wrong": "*Ik heb hier sinds twee jaren gewoond.*",
+         "right": "**Ik woon hier al twee jaar.**",
+         "why": "Was andauert, steht in der Gegenwart."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Zeit: **om** die Uhr, **op** den Tag, **in** den Monat und das Jahr. Wohin? **naar**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vprep",
+   "title": "Verben mit fester Präposition",
+   "short": "wachten op, denken aan …",
+   "group": "Präpositionen",
+   "practice": "prep",
+   "source": "Essential Dutch Grammar, S. 72–73",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Viele Verben verlangen eine ganz bestimmte Präposition: **wachten op** (warten auf), **denken aan** (denken an), **houden van** (lieben, mögen). Die Präposition gehört fest zum Verb und muss mitgelernt werden – es gibt dafür keine verlässliche Regel."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "In diesen Verbindungen hat die Präposition oft keine eigene Bedeutung mehr – sie ist mit dem Verb „verwachsen“. Manchmal ist sie wie im Deutschen (*denken aan* – denken an), oft aber nicht (*houden van* – lieben)."
+      },
+      {
+       "p": "Die Präposition steht meist weit hinten im Satz und kann sich vom Rest lösen: *Ik wacht al een uur **op** de bus.* – *Waar wacht je **op**?* – *Daar heb ik niet **aan** gedacht.*"
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Achtung: andere Präposition, andere Bedeutung",
+     "blocks": [
+      {
+       "list": [
+        "**vragen om** (bitten um) – **vragen naar** (fragen nach)",
+        "**denken aan** (denken an) – **denken over** (nachdenken über)",
+        "**zorgen voor** (sorgen für, sich kümmern um)",
+        "Manche Verben erlauben zwei Präpositionen mit gleicher Bedeutung, z. B. *beginnen met / aan*. In der Übung zählen alle richtigen Varianten."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik wacht op de bus.",
+         "de": "Ich warte auf den Bus."
+        },
+        {
+         "nl": "Ik denk vaak aan jou.",
+         "de": "Ich denke oft an dich."
+        },
+        {
+         "nl": "Zij houdt van muziek.",
+         "de": "Sie liebt Musik."
+        },
+        {
+         "nl": "Ik zoek naar mijn sleutels.",
+         "de": "Ich suche nach meinen Schlüsseln."
+        },
+        {
+         "nl": "We lachen om de grap.",
+         "de": "Wir lachen über den Witz."
+        },
+        {
+         "nl": "Ik feliciteer je met je verjaardag.",
+         "de": "Ich gratuliere dir zum Geburtstag."
+        },
+        {
+         "nl": "Hij is verliefd op haar.",
+         "de": "Er ist in sie verliebt."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ik denk op jou.*",
+         "right": "**Ik denk aan jou.**",
+         "why": "denken verlangt aan."
+        },
+        {
+         "wrong": "*Ik wacht voor de bus.*",
+         "right": "**Ik wacht op de bus.**",
+         "why": "„voor de bus“ heißt „vor dem Bus“."
+        },
+        {
+         "wrong": "*Ik feliciteer je tot …*",
+         "right": "**Ik feliciteer je met …**",
+         "why": "gratulieren zu = feliciteren met."
+        },
+        {
+         "wrong": "*Hij is verliefd in haar.*",
+         "right": "**Hij is verliefd op haar.**",
+         "why": "verliebt in = verliefd op."
+        },
+        {
+         "wrong": "*Ik ben geïnteresseerd aan …*",
+         "right": "**Ik ben geïnteresseerd in …**",
+         "why": "interessiert an = geïnteresseerd in."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Lerne immer **Verb + Präposition** als ein Paket – am besten mit einem kurzen Beispielsatz, den du laut sagst."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "title": "Die Zeiten im Überblick",
+   "short": "Gegenwart, Vergangenheit, Zukunft",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, S. 45–58, 84–87",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die sechs Zeitformen",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "In der App",
+         "Fachbegriff",
+         "Beispiel"
+        ],
+        "rows": [
+         [
+          "Gegenwart",
+          "Präsens",
+          "ik werk"
+         ],
+         [
+          "Vergangenheit (Perfekt)",
+          "Perfekt",
+          "ik heb gewerkt"
+         ],
+         [
+          "Einfache Vergangenheit",
+          "Imperfekt",
+          "ik werkte"
+         ],
+         [
+          "Vorvergangenheit",
+          "Plusquamperfekt",
+          "ik had gewerkt"
+         ],
+         [
+          "Zukunft",
+          "Futur I",
+          "ik zal werken"
+         ],
+         [
+          "Abgeschlossene Zukunft",
+          "Futur II",
+          "ik zal gewerkt hebben"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So hängen sie zusammen",
+     "blocks": [
+      {
+       "list": [
+        "**Ein Wort:** Gegenwart und einfache Vergangenheit (*werk, werkte*).",
+        "**Hilfsverb + Partizip:** Perfekt und Vorvergangenheit mit **hebben** oder **zijn** (*heb gewerkt, had gewerkt*).",
+        "**zullen + Infinitiv:** Zukunft (*zal werken*), mit Partizip die abgeschlossene Zukunft (*zal gewerkt hebben*).",
+        "Die nicht konjugierten Teile (Partizip, Infinitiv) stehen **am Satzende**: *Ik heb gisteren lang **gewerkt**.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Was brauchst du am meisten?",
+     "blocks": [
+      {
+       "list": [
+        "Im Alltag reichen fast immer **Gegenwart** und **Vergangenheit (Perfekt)**.",
+        "Die **einfache Vergangenheit** brauchst du beim Erzählen und für sehr häufige Verben (*was, had, ging*).",
+        "Über die Zukunft spricht man meist mit der **Gegenwart** und einer Zeitangabe: *Ik kom morgen.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik werk vandaag.",
+         "de": "Ich arbeite heute."
+        },
+        {
+         "nl": "Ik heb gisteren gewerkt.",
+         "de": "Ich habe gestern gearbeitet."
+        },
+        {
+         "nl": "Toen werkte ik in Utrecht.",
+         "de": "Damals arbeitete ich in Utrecht."
+        },
+        {
+         "nl": "Ik had al gewerkt.",
+         "de": "Ich hatte schon gearbeitet."
+        },
+        {
+         "nl": "Ik zal morgen werken.",
+         "de": "Ich werde morgen arbeiten."
+        },
+        {
+         "nl": "Morgen zal ik het gedaan hebben.",
+         "de": "Morgen werde ich es gemacht haben."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Wie im Deutschen – nur dass **werden** nicht **worden** ist: Zukunft mit **zullen** (*Ik zal komen* = ich werde kommen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-praesens",
+   "title": "Gegenwart (Präsens)",
+   "short": "ik werk, jij werkt, wij werken",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, S. 45–48",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Gegenwart bildest du aus dem **Stamm** des Verbs: Infinitiv minus **-en** (*werken* → *werk*). Dann kommen die Endungen dazu:"
+      },
+      {
+       "table": {
+        "head": [
+         "Person",
+         "Endung",
+         "Beispiel"
+        ],
+        "rows": [
+         [
+          "ik",
+          "–",
+          "ik werk"
+         ],
+         [
+          "jij, u, hij, zij, het",
+          "-t",
+          "jij werkt, hij werkt"
+         ],
+         [
+          "wij, jullie, zij (Mehrzahl)",
+          "-en",
+          "wij werken"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "**Fragen und Umstellung:** Steht **jij/je** hinter dem Verb, fällt das **-t** weg: *Jij werkt.* → ***Werk jij?***",
+        "**Rechtschreibung:** Der Stamm wird so geschrieben, dass die Aussprache gleich bleibt: *maken → ik maak*, *zitten → ik zit*, *leven → ik leef* (v wird f), *reizen → ik reis* (z wird s).",
+        "Endet der Stamm schon auf **-t**, kommt kein zweites t dazu: *ik zit, hij zit*. Endet er auf **-d**, schreibt man trotzdem **-dt**: *hij vindt, hij wordt*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man die Gegenwart?",
+     "blocks": [
+      {
+       "list": [
+        "Für jetzt und für Gewohnheiten: *Ik werk in Utrecht.*",
+        "Für die nahe Zukunft mit Zeitangabe: *Ik kom morgen.*",
+        "Für etwas, das in der Vergangenheit begann und noch andauert: *Ik woon **al** twee jaar hier.* (seit zwei Jahren)",
+        "Für „gerade dabei sein“: ***aan het** + Infinitiv* (*Ik ben aan het koken.*) oder *zitten/staan/liggen + te*: *Wij zitten te lezen.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik woon in Leiden.",
+         "de": "Ich wohne in Leiden."
+        },
+        {
+         "nl": "Werk jij morgen?",
+         "de": "Arbeitest du morgen?"
+        },
+        {
+         "nl": "Hij leest de krant.",
+         "de": "Er liest die Zeitung."
+        },
+        {
+         "nl": "Wij reizen graag.",
+         "de": "Wir reisen gern."
+        },
+        {
+         "nl": "Ik ben aan het koken.",
+         "de": "Ich koche gerade."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Unregelmäßige Verben",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "",
+         "zijn",
+         "hebben",
+         "gaan",
+         "kunnen"
+        ],
+        "rows": [
+         [
+          "ik",
+          "ben",
+          "heb",
+          "ga",
+          "kan"
+         ],
+         [
+          "jij",
+          "bent",
+          "hebt",
+          "gaat",
+          "kunt (kan)"
+         ],
+         [
+          "hij/zij",
+          "is",
+          "heeft",
+          "gaat",
+          "kan"
+         ],
+         [
+          "wij/jullie/zij",
+          "zijn",
+          "hebben",
+          "gaan",
+          "kunnen"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Weitere wichtige: *willen (ik wil, jij wil/wilt, hij wil)*, *mogen (ik mag)*, *zullen (ik zal, jij zult/zal)*, *komen (ik kom, wij komen)*."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*hij werk*",
+         "right": "**hij werkt**",
+         "why": "Bei hij/zij/het gehört ein -t dazu."
+        },
+        {
+         "wrong": "*Werkt jij?*",
+         "right": "**Werk jij?**",
+         "why": "Steht jij hinter dem Verb, fällt das -t weg."
+        },
+        {
+         "wrong": "*Ik bin moe.*",
+         "right": "**Ik ben moe.**",
+         "why": "zijn: ik ben, jij bent."
+        },
+        {
+         "wrong": "*Ik ben werkend.*",
+         "right": "**Ik ben aan het werken.**",
+         "why": "„gerade“ = aan het + Infinitiv."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "*ik* = nur der Stamm, *jij/hij* = Stamm + **t**, Mehrzahl = Infinitiv. Und: „Werk jij?“ ohne t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-perfekt",
+   "title": "Vergangenheit (Perfekt)",
+   "short": "ik heb gewerkt, ik ben gegaan",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, S. 51–55",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Das Perfekt besteht aus **hebben** oder **zijn** (in der Gegenwart) und dem **Partizip** am Satzende: *Ik **heb** gisteren **gewerkt**.* – *Zij **is** naar huis **gegaan**.*"
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So bildest du das Partizip",
+     "blocks": [
+      {
+       "list": [
+        "**Regelmäßig:** **ge-** + Stamm + **-t** oder **-d**. Endet der Stamm auf einen Buchstaben aus **'t kofschip** (t, k, f, s, ch, p), kommt **-t**: *werken → gewerkt, koken → gekookt*. Sonst **-d**: *wonen → gewoond, spelen → gespeeld*.",
+        "Achtung bei **v/z** im Infinitiv: Entscheidend ist der Infinitiv, nicht der Stamm: *leven → geleefd, reizen → gereisd*.",
+        "**Unregelmäßig:** **ge-** + oft veränderter Stamm + **-en**: *eten → gegeten, lezen → gelezen, schrijven → geschreven, drinken → gedronken*. Einige ganz unregelmäßig: *brengen → gebracht, denken → gedacht, zijn → geweest, hebben → gehad*.",
+        "**Kein ge-** bei Verben mit **be-, ge-, her-, er-, ont-, ver-**: *betalen → betaald, vergeten → vergeten, ontmoeten → ontmoet*.",
+        "**Trennbare Verben:** ge- in die Mitte: *opbellen → opgebeld, aankomen → aangekomen*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "hebben oder zijn?",
+     "blocks": [
+      {
+       "list": [
+        "**hebben** bei den meisten Verben: *Ik heb hem gezien. Hij heeft lang geslapen.*",
+        "**zijn** bei Bewegung **zu einem Ziel** und bei **Veränderung**: *Wij zijn naar Utrecht gefietst. Hij is ingeslapen. Zij zijn gestorven.*",
+        "Immer **zijn**: *gaan, komen, blijven, zijn, worden, beginnen*: *Ik ben thuis gebleven. Hij is er nooit geweest.*",
+        "Bewegung **ohne Ziel** → **hebben**: *Ik heb gewandeld.* – mit Ziel → **zijn**: *Ik ben naar de stad gewandeld.*",
+        "*vergeten*: **zijn** = nicht mehr wissen (*Ik ben zijn naam vergeten*), **hebben** = liegen lassen (*Ik heb mijn boek vergeten*)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik heb een boek gekocht.",
+         "de": "Ich habe ein Buch gekauft."
+        },
+        {
+         "nl": "Wij hebben in Den Haag gewoond.",
+         "de": "Wir haben in Den Haag gewohnt."
+        },
+        {
+         "nl": "Zij is naar huis gegaan.",
+         "de": "Sie ist nach Hause gegangen."
+        },
+        {
+         "nl": "Ik ben begonnen.",
+         "de": "Ich habe angefangen."
+        },
+        {
+         "nl": "Heb je de film al gezien?",
+         "de": "Hast du den Film schon gesehen?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Wann Perfekt, wann einfache Vergangenheit?",
+     "blocks": [
+      {
+       "p": "Im Niederländischen ist das **Perfekt die normale Vergangenheit** im Gespräch. Die einfache Vergangenheit klingt eher nach Erzählung. Ein Bedeutungsunterschied besteht kaum."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ik heb begonnen.*",
+         "right": "**Ik ben begonnen.**",
+         "why": "beginnen geht mit zijn – anders als „ich habe angefangen“."
+        },
+        {
+         "wrong": "*Ik ben gewandeld.* (ohne Ziel)",
+         "right": "**Ik heb gewandeld.**",
+         "why": "Bewegung ohne Ziel: hebben."
+        },
+        {
+         "wrong": "*gewerkd, gewoont*",
+         "right": "**gewerkt, gewoond**",
+         "why": "'t kofschip: k → -t, n → -d."
+        },
+        {
+         "wrong": "*Ik heb gekocht een boek.*",
+         "right": "**Ik heb een boek gekocht.**",
+         "why": "Das Partizip steht am Ende."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "**'t kofschip**: Ist der letzte Buchstabe des Stamms in diesem Wort enthalten, endet das Partizip auf **-t**, sonst auf **-d**. Und: Wer irgendwohin geht, **ist** gegangen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-imperfekt",
+   "title": "Einfache Vergangenheit (Imperfekt)",
+   "short": "ik werkte, ik ging",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, S. 48–51, 88–94",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die einfache Vergangenheit ist **ein Wort**. Regelmäßige Verben bekommen **-te/-ten** oder **-de/-den**, unregelmäßige Verben ändern ihren Vokal: *ik werkte, wij werkten – ik ging, wij gingen*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "**Regelmäßig:** Stamm + **-te** (Mehrzahl **-ten**), wenn der Stamm auf einen Buchstaben aus **'t kofschip** endet: *werken → werkte*. Sonst **-de/-den**: *wonen → woonde, trouwen → trouwde*. Bei **v/z** zählt der Infinitiv: *leven → leefde, reizen → reisde*.",
+        "Endet der Stamm schon auf t oder d, entsteht ein doppelter Buchstabe: *zetten → zette, antwoorden → antwoordde*.",
+        "**Unregelmäßig:** neuer Vokal, in der Einzahl **ohne Endung**, in der Mehrzahl **-en**: *drinken → dronk/dronken, gaan → ging/gingen, zijn → was/waren, hebben → had/hadden*.",
+        "Bei einigen wird der Vokal in der Mehrzahl lang: *eten → at/aten, komen → kwam/kwamen*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "list": [
+        "Beim **Erzählen** von Abläufen: *Ik stond op, dronk koffie en ging naar mijn werk.*",
+        "Bei sehr häufigen Verben auch im Gespräch: *Het was leuk. Ik had geen tijd. Ik moest werken.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik werkte gisteren lang.",
+         "de": "Ich arbeitete gestern lange."
+        },
+        {
+         "nl": "Wij woonden in Gent.",
+         "de": "Wir wohnten in Gent."
+        },
+        {
+         "nl": "Hij ging naar huis.",
+         "de": "Er ging nach Hause."
+        },
+        {
+         "nl": "Het was koud.",
+         "de": "Es war kalt."
+        },
+        {
+         "nl": "Zij aten samen.",
+         "de": "Sie aßen zusammen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen",
+     "blocks": [
+      {
+       "p": "Unregelmäßige Formen muss man lernen – es gibt Muster (*schrijven – schreef, blijven – bleef, kijken – keek*), aber keine sichere Regel. Im Zeiten-Trainer sind alle Formen gepflegt."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*ik werkde*",
+         "right": "**ik werkte**",
+         "why": "k steht in 't kofschip → -te."
+        },
+        {
+         "wrong": "*ik drinkte*",
+         "right": "**ik dronk**",
+         "why": "drinken ist unregelmäßig."
+        },
+        {
+         "wrong": "*wij ging*",
+         "right": "**wij gingen**",
+         "why": "In der Mehrzahl kommt -en dazu."
+        },
+        {
+         "wrong": "*ik antwoorde*",
+         "right": "**ik antwoordde**",
+         "why": "Stamm antwoord + de."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Einfache Vergangenheit und Partizip folgen derselben t/d-Regel: **werkte – gewerkt**, **woonde – gewoond**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-plusq",
+   "title": "Vorvergangenheit (Plusquamperfekt)",
+   "short": "ik had gewerkt, ik was gegaan",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, Anhang A–B (S. 84–87)",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Vorvergangenheit bildest du wie das Perfekt – nur steht das Hilfsverb in der **einfachen Vergangenheit**: **had/hadden** oder **was/waren** + Partizip am Ende."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Perfekt",
+         "Vorvergangenheit"
+        ],
+        "rows": [
+         [
+          "ik heb gewerkt",
+          "ik had gewerkt"
+         ],
+         [
+          "wij hebben gegeten",
+          "wij hadden gegeten"
+         ],
+         [
+          "zij is vertrokken",
+          "zij was vertrokken"
+         ],
+         [
+          "wij zijn gekomen",
+          "wij waren gekomen"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Ob **hebben** oder **zijn**, entscheidest du genau wie im Perfekt."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "p": "Wenn etwas **schon vorher** passiert war – vor einem anderen Ereignis in der Vergangenheit: *Toen ik aankwam, **was** de trein al **vertrokken**.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik had al gegeten.",
+         "de": "Ich hatte schon gegessen."
+        },
+        {
+         "nl": "Zij was al naar huis gegaan.",
+         "de": "Sie war schon nach Hause gegangen."
+        },
+        {
+         "nl": "We hadden het niet geweten.",
+         "de": "Wir hatten es nicht gewusst."
+        },
+        {
+         "nl": "Hij had de film al gezien.",
+         "de": "Er hatte den Film schon gesehen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ik had gegaan.*",
+         "right": "**Ik was gegaan.**",
+         "why": "gaan geht mit zijn – auch hier."
+        },
+        {
+         "wrong": "*Wij had gegeten.*",
+         "right": "**Wij hadden gegeten.**",
+         "why": "In der Mehrzahl hadden/waren."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Perfekt nehmen und das Hilfsverb eine Stufe „zurückschieben“: **heb → had, ben → was**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-futur",
+   "title": "Zukunft (Futur I)",
+   "short": "ik zal werken",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, Anhang A–B (S. 84–87)",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Zukunft bildest du mit **zullen** + Infinitiv am Satzende: *Ik **zal** je morgen **helpen**.*"
+      },
+      {
+       "table": {
+        "head": [
+         "Person",
+         "zullen"
+        ],
+        "rows": [
+         [
+          "ik",
+          "zal"
+         ],
+         [
+          "jij, u",
+          "zult (jij auch: zal)"
+         ],
+         [
+          "hij, zij, het",
+          "zal"
+         ],
+         [
+          "wij, jullie, zij",
+          "zullen"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "**zullen** steht an der Stelle des Verbs, der Infinitiv ganz am Ende. Bei Fragen kommt zullen nach vorn: *Zal ik je helpen?* (Soll ich dir helfen?)"
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "list": [
+        "Für **Versprechen** und feste Absichten: *Ik zal het niet vergeten.*",
+        "Für **Vermutungen**: *Het zal wel goed zijn.* (Es wird schon gut sein.)",
+        "Im Alltag spricht man über die Zukunft aber meist mit der **Gegenwart** (*Ik kom morgen*) oder mit **gaan + Infinitiv** (*Ik ga morgen werken*)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik zal je bellen.",
+         "de": "Ich werde dich anrufen."
+        },
+        {
+         "nl": "Zij zullen morgen komen.",
+         "de": "Sie werden morgen kommen."
+        },
+        {
+         "nl": "Jij zult het zien.",
+         "de": "Du wirst es sehen."
+        },
+        {
+         "nl": "Zal ik het raam opendoen?",
+         "de": "Soll ich das Fenster öffnen?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ik word morgen werken.*",
+         "right": "**Ik zal morgen werken.**",
+         "why": "worden heißt „werden“ nur im Sinn von „zu etwas werden“ und im Passiv."
+        },
+        {
+         "wrong": "*Ik zal werken morgen.*",
+         "right": "**Ik zal morgen werken.**",
+         "why": "Der Infinitiv steht am Ende."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Deutsch **werden** = niederländisch **zullen**. *Worden* bedeutet „werden zu“: *Hij wordt leraar.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-futur2",
+   "title": "Abgeschlossene Zukunft (Futur II)",
+   "short": "ik zal gewerkt hebben",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Essential Dutch Grammar, Anhang A–B (S. 84–87)",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**zullen** + Partizip + **hebben** oder **zijn** (im Infinitiv). Beide Reihenfolgen sind richtig: *Ik **zal** het **gelezen hebben*** oder *Ik **zal** het **hebben gelezen***."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Nimm das Perfekt (*ik heb gelezen, ik ben vertrokken*), setze **zal/zult/zullen** an die Stelle des Hilfsverbs und stelle **hebben/zijn** als Infinitiv ans Ende: *ik zal gelezen hebben, ik zal vertrokken zijn*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "list": [
+        "Etwas ist bis zu einem Zeitpunkt in der Zukunft **erledigt**: *Morgen om vijf uur zal ik het boek uitgelezen hebben.*",
+        "Eine **Vermutung** über die Vergangenheit: *Hij zal de trein wel gemist hebben.* (Er wird den Zug wohl verpasst haben.)",
+        "Sie ist eher selten – im Gespräch reicht oft das Perfekt mit Zeitangabe."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik zal het gelezen hebben.",
+         "de": "Ich werde es gelesen haben."
+        },
+        {
+         "nl": "Zij zal vertrokken zijn.",
+         "de": "Sie wird abgereist sein."
+        },
+        {
+         "nl": "Wij zullen gegeten hebben.",
+         "de": "Wir werden gegessen haben."
+        },
+        {
+         "nl": "Hij zal het wel vergeten zijn.",
+         "de": "Er wird es wohl vergessen haben."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Zij zal vertrokken hebben.*",
+         "right": "**Zij zal vertrokken zijn.**",
+         "why": "hebben oder zijn wie im Perfekt."
+        },
+        {
+         "wrong": "*Ik word het gelezen hebben.*",
+         "right": "**Ik zal het gelezen hebben.**",
+         "why": "Zukunft immer mit zullen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Perfekt + **zal**: *ik heb gelezen* → *ik **zal** gelezen **hebben***."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wordorder",
+   "title": "Satzstellung",
+   "short": "Verb an zweiter Stelle, Partizip am Ende",
+   "group": "Satzbau",
+   "practice": "sbuild",
+   "source": "Essential Dutch Grammar, S. 10–12, 31",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Im Hauptsatz steht das konjugierte Verb an **zweiter Stelle**. Partizip und Infinitiv kommen **ans Ende**. Das ist fast genau wie im Deutschen."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "**Normaler Satz:** *Ik **help** hem.* – *Hij **zal** ons **helpen**.*",
+        "**Etwas anderes vorn:** Dann folgt das Subjekt direkt nach dem Verb: ***Morgen moeten** wij vertrekken.*",
+        "**Ja/Nein-Frage und Aufforderung:** Verb an erster Stelle: ***Lees** u deze krant? **Kom** toch mee!*",
+        "**Nebensatz** (nach *dat, omdat, of, als, wanneer …*): das konjugierte Verb ans Ende: *Ik weet niet, of hij morgen **komt**.*",
+        "**Reihenfolge im Mittelfeld:** Zeit – Art – Ort: *Ik ga **morgen met de trein naar Utrecht**.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik heb hem gisteren gezien.",
+         "de": "Ich habe ihn gestern gesehen."
+        },
+        {
+         "nl": "Gisteren ben ik in Delft geweest.",
+         "de": "Gestern war ich in Delft."
+        },
+        {
+         "nl": "Heb je de film al gezien?",
+         "de": "Hast du den Film schon gesehen?"
+        },
+        {
+         "nl": "Ik blijf thuis, omdat het regent.",
+         "de": "Ich bleibe zu Hause, weil es regnet."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Unterschied zum Deutschen",
+     "blocks": [
+      {
+       "p": "Im Nebensatz darf das Hilfsverb **vor oder nach** dem Partizip stehen: *dat hij het **gedaan heeft*** oder *dat hij het **heeft gedaan***. Beides ist richtig."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Morgen ik ga naar Utrecht.*",
+         "right": "**Morgen ga ik naar Utrecht.**",
+         "why": "Verb an zweiter Stelle."
+        },
+        {
+         "wrong": "*Ik heb gezien de film.*",
+         "right": "**Ik heb de film gezien.**",
+         "why": "Partizip ans Ende."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Denk deutsch: Verb an Platz zwei, der Rest ans Ende. Im Nebensatz wandert das Verb nach hinten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "title": "Verneinung: niet und geen",
+   "short": "nicht und kein",
+   "group": "Satzbau",
+   "practice": "stranslate",
+   "source": "Essential Dutch Grammar, S. 13–15",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**geen** ersetzt *een* oder steht vor Nomen ohne Artikel (wie „kein“). **niet** verneint alles andere (wie „nicht“)."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Wo steht niet?",
+     "blocks": [
+      {
+       "list": [
+        "Ganzer Satz verneint: **niet** am Ende: *Ik weet het **niet**.*",
+        "Vor Adjektiv nach *zijn*: *Ik ben **niet** rijk.*",
+        "Vor dem Teil, der verneint wird: *Hij speelt **niet** goed.* – *Hij gaat **niet** met de trein.*",
+        "Vor Partizip oder Infinitiv am Ende: *Ik heb hem **niet** gezien. Zij wil **niet** komen.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "nl": "Ik heb geen tijd.",
+         "de": "Ich habe keine Zeit."
+        },
+        {
+         "nl": "Spreek je geen Nederlands?",
+         "de": "Sprichst du kein Niederländisch?"
+        },
+        {
+         "nl": "Dat weet ik niet.",
+         "de": "Das weiß ich nicht."
+        },
+        {
+         "nl": "Hij komt nog niet.",
+         "de": "Er kommt noch nicht."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ik heb niet tijd.*",
+         "right": "**Ik heb geen tijd.**",
+         "why": "Vor Nomen ohne Artikel: geen."
+        },
+        {
+         "wrong": "*Ik heb gezien hem niet.*",
+         "right": "**Ik heb hem niet gezien.**",
+         "why": "niet vor das Partizip am Ende."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Wo du auf Deutsch **kein** sagst, sagst du **geen**; wo du **nicht** sagst, sagst du **niet**."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

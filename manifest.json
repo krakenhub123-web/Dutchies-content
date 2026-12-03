@@ -1,5 +1,5 @@
 {
-  "contentVersion": 4,
+  "contentVersion": 5,
   "packs": [
     {
       "id": "sentences-core",
@@ -22,14 +22,20 @@
     {
       "id": "grammatik",
       "file": "packs/grammatik.json",
-      "version": 1,
-      "sha256": "366c2377ea28459cb87251fa8747e796ce7228472bf8cadab308e2372fa3600d"
+      "version": 2,
+      "sha256": "b0838c68371356d29627f5ad28feeb7a25697e1f3a9eb0596645e2cc27f7a37d"
     },
     {
       "id": "words-hh",
       "file": "packs/words-hh.json",
       "version": 1,
       "sha256": "fff8224c3bc3b50ac592dbd4ebcbdcde35ad90f2d41a39fc97b5d505622894b0"
+    },
+    {
+      "id": "wendungen",
+      "file": "packs/wendungen.json",
+      "version": 1,
+      "sha256": "0cc003f2ce4f5aba4673e1b420e8ad9f5306a963912948b1a92f10ec6bce1674"
     }
   ]
 }
