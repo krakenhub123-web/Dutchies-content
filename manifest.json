@@ -1,5 +1,5 @@
 {
-  "contentVersion": 5,
+  "contentVersion": 7,
   "packs": [
     {
       "id": "sentences-core",
@@ -36,6 +36,24 @@
       "file": "packs/wendungen.json",
       "version": 1,
       "sha256": "0cc003f2ce4f5aba4673e1b420e8ad9f5306a963912948b1a92f10ec6bce1674"
+    },
+    {
+      "id": "words-hh-2000",
+      "file": "packs/words-hh-2000.json",
+      "version": 1,
+      "sha256": "778913265e4da00a57af636ef99819567fa8de0949bd1d8d89f916fa728f2266"
+    },
+    {
+      "id": "words-hh-3000",
+      "file": "packs/words-hh-3000.json",
+      "version": 1,
+      "sha256": "c0ada402b72b3eca3081d9b7fa59e91900249d5f79cdff297853ac9c634bbbdb"
+    },
+    {
+      "id": "words-hh-4000",
+      "file": "packs/words-hh-4000.json",
+      "version": 1,
+      "sha256": "d8bb422f89fc877c349b09920949717a8b903fb9f81c3263d311c5b43ff09907"
     }
   ]
 }
