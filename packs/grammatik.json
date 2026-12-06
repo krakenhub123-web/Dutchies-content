@@ -3573,6 +3573,34 @@
         {
          "nl": "Ik ben aan het koken.",
          "de": "Ich koche gerade."
+        },
+        {
+         "nl": "Zij werkt in een ziekenhuis.",
+         "de": "Sie arbeitet in einem Krankenhaus."
+        },
+        {
+         "nl": "Jullie spreken goed Nederlands.",
+         "de": "Ihr sprecht gut Niederländisch."
+        },
+        {
+         "nl": "Ik zit in de trein.",
+         "de": "Ich sitze im Zug."
+        },
+        {
+         "nl": "Hij vindt het boek mooi.",
+         "de": "Er findet das Buch schön."
+        },
+        {
+         "nl": "Wat drink jij?",
+         "de": "Was trinkst du?"
+        },
+        {
+         "nl": "Zij hebben twee kinderen.",
+         "de": "Sie haben zwei Kinder."
+        },
+        {
+         "nl": "Ik woon al drie jaar in Utrecht.",
+         "de": "Ich wohne schon seit drei Jahren in Utrecht."
         }
        ]
       }
@@ -3741,6 +3769,34 @@
         {
          "nl": "Heb je de film al gezien?",
          "de": "Hast du den Film schon gesehen?"
+        },
+        {
+         "nl": "Hij heeft de hele dag gewerkt.",
+         "de": "Er hat den ganzen Tag gearbeitet."
+        },
+        {
+         "nl": "Wij hebben pizza gegeten.",
+         "de": "Wir haben Pizza gegessen."
+        },
+        {
+         "nl": "Ik ben thuis gebleven.",
+         "de": "Ich bin zu Hause geblieben."
+        },
+        {
+         "nl": "Zij zijn naar Amsterdam gefietst.",
+         "de": "Sie sind nach Amsterdam geradelt."
+        },
+        {
+         "nl": "Ik heb de rekening betaald.",
+         "de": "Ich habe die Rechnung bezahlt."
+        },
+        {
+         "nl": "Hebben jullie goed geslapen?",
+         "de": "Habt ihr gut geschlafen?"
+        },
+        {
+         "nl": "Hij is ziek geworden.",
+         "de": "Er ist krank geworden."
         }
        ]
       }
@@ -3864,6 +3920,34 @@
         {
          "nl": "Zij aten samen.",
          "de": "Sie aßen zusammen."
+        },
+        {
+         "nl": "Ik woonde toen in Rotterdam.",
+         "de": "Ich wohnte damals in Rotterdam."
+        },
+        {
+         "nl": "Wij speelden vroeger vaak buiten.",
+         "de": "Wir spielten früher oft draußen."
+        },
+        {
+         "nl": "Ik had geen tijd.",
+         "de": "Ich hatte keine Zeit."
+        },
+        {
+         "nl": "Zij kwam te laat.",
+         "de": "Sie kam zu spät."
+        },
+        {
+         "nl": "Hij zat de hele avond te lezen.",
+         "de": "Er saß den ganzen Abend und las."
+        },
+        {
+         "nl": "Het regende de hele dag.",
+         "de": "Es regnete den ganzen Tag."
+        },
+        {
+         "nl": "Ik moest vroeg opstaan.",
+         "de": "Ich musste früh aufstehen."
         }
        ]
       }
@@ -4001,6 +4085,22 @@
         {
          "nl": "Hij had de film al gezien.",
          "de": "Er hatte den Film schon gesehen."
+        },
+        {
+         "nl": "Toen ik belde, was hij al vertrokken.",
+         "de": "Als ich anrief, war er schon abgereist."
+        },
+        {
+         "nl": "Wij hadden nog nooit sushi gegeten.",
+         "de": "Wir hatten noch nie Sushi gegessen."
+        },
+        {
+         "nl": "Zij had haar sleutels vergeten.",
+         "de": "Sie hatte ihre Schlüssel vergessen."
+        },
+        {
+         "nl": "De film was al begonnen.",
+         "de": "Der Film hatte schon angefangen."
         }
        ]
       }
@@ -4123,6 +4223,22 @@
         {
          "nl": "Zal ik het raam opendoen?",
          "de": "Soll ich das Fenster öffnen?"
+        },
+        {
+         "nl": "Wij zullen het proberen.",
+         "de": "Wir werden es versuchen."
+        },
+        {
+         "nl": "Het zal wel goed komen.",
+         "de": "Es wird schon gut gehen."
+        },
+        {
+         "nl": "Ik zal het niet vergeten.",
+         "de": "Ich werde es nicht vergessen."
+        },
+        {
+         "nl": "Zullen we morgen gaan?",
+         "de": "Wollen wir morgen gehen?"
         }
        ]
       }
@@ -4219,6 +4335,18 @@
         {
          "nl": "Hij zal het wel vergeten zijn.",
          "de": "Er wird es wohl vergessen haben."
+        },
+        {
+         "nl": "Volgende week zal ik het werk afgemaakt hebben.",
+         "de": "Nächste Woche werde ich die Arbeit beendet haben."
+        },
+        {
+         "nl": "Ze zal de trein wel gemist hebben.",
+         "de": "Sie wird den Zug wohl verpasst haben."
+        },
+        {
+         "nl": "Om acht uur zullen we gegeten hebben.",
+         "de": "Um acht werden wir gegessen haben."
         }
        ]
       }

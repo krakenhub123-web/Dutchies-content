@@ -1,5 +1,5 @@
 {
-  "contentVersion": 7,
+  "contentVersion": 8,
   "packs": [
     {
       "id": "sentences-core",
@@ -22,8 +22,8 @@
     {
       "id": "grammatik",
       "file": "packs/grammatik.json",
-      "version": 2,
-      "sha256": "b0838c68371356d29627f5ad28feeb7a25697e1f3a9eb0596645e2cc27f7a37d"
+      "version": 3,
+      "sha256": "1bc17ec70227cbcff357897c9b4ac99111488e6f01eb54f2bdadcea55dadb012"
     },
     {
       "id": "words-hh",
