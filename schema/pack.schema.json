@@ -59,6 +59,9 @@
       "items": {
         "$ref": "#/$defs/guide"
       }
+    },
+    "book": {
+      "$ref": "#/$defs/book"
     }
   },
   "$defs": {
@@ -451,6 +454,92 @@
               },
               "blocks": {
                 "type": "array"
+              }
+            }
+          }
+        }
+      }
+    },
+    "book": {
+      "type": "object",
+      "description": "Buch-Paket: welche Wörter in welchem Kapitel vorkommen (kein Buchtext). Mehrere Pakete eines Buchs werden über id zusammengeführt.",
+      "required": [
+        "id",
+        "title",
+        "author",
+        "chapterCount",
+        "chapters",
+        "entries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string",
+          "description": "Übersetzung, Verlag"
+        },
+        "chapterCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "n",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "title": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "entries": {
+          "type": "array",
+          "description": "Wörter in Buchreihenfolge: Kapitel des ersten Vorkommens, Anzahl, Formen im Text",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "ch"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^w-[0-9]{4,}$"
+              },
+              "ch": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "forms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
               }
             }
           }

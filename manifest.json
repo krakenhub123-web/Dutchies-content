@@ -1,5 +1,5 @@
 {
-  "contentVersion": 8,
+  "contentVersion": 9,
   "packs": [
     {
       "id": "sentences-core",
@@ -54,6 +54,12 @@
       "file": "packs/words-hh-4000.json",
       "version": 1,
       "sha256": "d8bb422f89fc877c349b09920949717a8b903fb9f81c3263d311c5b43ff09907"
+    },
+    {
+      "id": "buch-krabbenschip-1",
+      "file": "packs/buch-krabbenschip-1.json",
+      "version": 1,
+      "sha256": "f12a217beb4d463a51fb41627510a5b2bd028524e91c5f9fcdec3764e2c2d96a"
     }
   ]
 }
