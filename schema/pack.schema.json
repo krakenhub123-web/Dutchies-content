@@ -62,6 +62,69 @@
     },
     "book": {
       "$ref": "#/$defs/book"
+    },
+    "irregular": {
+      "description": "Unregelmäßigkeiten-Seite (ab App 2.6.0; ältere Apps ignorieren das Feld): unregelmäßige Mehrzahl und Steigerung",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "plurals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "sg",
+              "pl",
+              "de"
+            ],
+            "properties": {
+              "sg": {
+                "type": "string"
+              },
+              "pl": {
+                "type": "string"
+              },
+              "de": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "comparatives": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pos",
+              "comp",
+              "sup",
+              "de"
+            ],
+            "properties": {
+              "pos": {
+                "type": "string"
+              },
+              "comp": {
+                "type": "string"
+              },
+              "sup": {
+                "type": "string"
+              },
+              "de": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
     }
   },
   "$defs": {

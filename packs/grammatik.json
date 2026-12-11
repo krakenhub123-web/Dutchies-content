@@ -4569,5 +4569,360 @@
     }
    ]
   }
- ]
+ ],
+ "irregular": {
+  "plurals": [
+   {
+    "sg": "dag",
+    "pl": "dagen",
+    "de": "der Tag",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "weg",
+    "pl": "wegen",
+    "de": "der Weg",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "dak",
+    "pl": "daken",
+    "de": "das Dach",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "gat",
+    "pl": "gaten",
+    "de": "das Loch",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "bad",
+    "pl": "baden",
+    "de": "das Bad",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "pad",
+    "pl": "paden",
+    "de": "der Pfad",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "dal",
+    "pl": "dalen",
+    "de": "das Tal",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "glas",
+    "pl": "glazen",
+    "de": "das Glas",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "graf",
+    "pl": "graven",
+    "de": "das Grab",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "staf",
+    "pl": "staven",
+    "de": "der Stab",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "hof",
+    "pl": "hoven",
+    "de": "der Hof",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "god",
+    "pl": "goden",
+    "de": "der Gott",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "lot",
+    "pl": "loten",
+    "de": "das Los, das Schicksal",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "slot",
+    "pl": "sloten",
+    "de": "das Schloss",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "oorlog",
+    "pl": "oorlogen",
+    "de": "der Krieg",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "bevel",
+    "pl": "bevelen",
+    "de": "der Befehl",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "verdrag",
+    "pl": "verdragen",
+    "de": "der Vertrag",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "gebrek",
+    "pl": "gebreken",
+    "de": "der Mangel",
+    "note": "Kurzer Vokal wird lang – kein doppelter Mitlaut"
+   },
+   {
+    "sg": "stad",
+    "pl": "steden",
+    "de": "die Stadt",
+    "note": "Der Vokal ändert sich"
+   },
+   {
+    "sg": "hoofdstad",
+    "pl": "hoofdsteden",
+    "de": "die Hauptstadt",
+    "note": "Der Vokal ändert sich"
+   },
+   {
+    "sg": "schip",
+    "pl": "schepen",
+    "de": "das Schiff",
+    "note": "Der Vokal ändert sich"
+   },
+   {
+    "sg": "lid",
+    "pl": "leden",
+    "de": "das Mitglied",
+    "note": "Der Vokal ändert sich"
+   },
+   {
+    "sg": "smid",
+    "pl": "smeden",
+    "de": "der Schmied",
+    "note": "Der Vokal ändert sich"
+   },
+   {
+    "sg": "kind",
+    "pl": "kinderen",
+    "de": "das Kind",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "ei",
+    "pl": "eieren",
+    "de": "das Ei",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "lied",
+    "pl": "liederen",
+    "de": "das Lied",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "rund",
+    "pl": "runderen",
+    "de": "das Rind",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "kalf",
+    "pl": "kalveren",
+    "de": "das Kalb",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "lam",
+    "pl": "lammeren",
+    "de": "das Lamm",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "blad",
+    "pl": "bladeren",
+    "de": "das Blatt (am Baum; bladen = Zeitschriften)",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "volk",
+    "pl": "volkeren",
+    "de": "das Volk (auch: volken)",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "been",
+    "pl": "beenderen",
+    "de": "der Knochen (Beine = benen)",
+    "note": "Mehrzahl auf -eren"
+   },
+   {
+    "sg": "koe",
+    "pl": "koeien",
+    "de": "die Kuh",
+    "note": "Mehrzahl auf -ien"
+   },
+   {
+    "sg": "vlo",
+    "pl": "vlooien",
+    "de": "der Floh",
+    "note": "Mehrzahl auf -ien"
+   },
+   {
+    "sg": "museum",
+    "pl": "musea",
+    "de": "das Museum (auch: museums)",
+    "note": "Aus dem Lateinischen und Griechischen"
+   },
+   {
+    "sg": "centrum",
+    "pl": "centra",
+    "de": "das Zentrum (auch: centrums)",
+    "note": "Aus dem Lateinischen und Griechischen"
+   },
+   {
+    "sg": "politicus",
+    "pl": "politici",
+    "de": "der Politiker",
+    "note": "Aus dem Lateinischen und Griechischen"
+   },
+   {
+    "sg": "catalogus",
+    "pl": "catalogi",
+    "de": "der Katalog (auch: catalogussen)",
+    "note": "Aus dem Lateinischen und Griechischen"
+   },
+   {
+    "sg": "crisis",
+    "pl": "crises",
+    "de": "die Krise (auch: crisissen)",
+    "note": "Aus dem Lateinischen und Griechischen"
+   },
+   {
+    "sg": "zakenman",
+    "pl": "zakenlieden",
+    "de": "der Geschäftsmann (auch: zakenmannen)",
+    "note": "-man wird zu -lieden oder -lui"
+   },
+   {
+    "sg": "timmerman",
+    "pl": "timmerlieden",
+    "de": "der Zimmermann (auch: timmerlui)",
+    "note": "-man wird zu -lieden oder -lui"
+   },
+   {
+    "sg": "mogelijkheid",
+    "pl": "mogelijkheden",
+    "de": "die Möglichkeit",
+    "note": "-heid wird zu -heden"
+   },
+   {
+    "sg": "gelegenheid",
+    "pl": "gelegenheden",
+    "de": "die Gelegenheit",
+    "note": "-heid wird zu -heden"
+   }
+  ],
+  "comparatives": [
+   {
+    "pos": "goed",
+    "comp": "beter",
+    "sup": "best",
+    "de": "gut",
+    "note": "Ganz unregelmäßig"
+   },
+   {
+    "pos": "veel",
+    "comp": "meer",
+    "sup": "meest",
+    "de": "viel",
+    "note": "Ganz unregelmäßig"
+   },
+   {
+    "pos": "weinig",
+    "comp": "minder",
+    "sup": "minst",
+    "de": "wenig",
+    "note": "Ganz unregelmäßig"
+   },
+   {
+    "pos": "graag",
+    "comp": "liever",
+    "sup": "liefst",
+    "de": "gern",
+    "note": "Ganz unregelmäßig"
+   },
+   {
+    "pos": "na",
+    "comp": "nader",
+    "sup": "naast",
+    "de": "nah",
+    "note": "Ganz unregelmäßig"
+   },
+   {
+    "pos": "duur",
+    "comp": "duurder",
+    "sup": "duurst",
+    "de": "teuer",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "ver",
+    "comp": "verder",
+    "sup": "verst",
+    "de": "weit",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "zwaar",
+    "comp": "zwaarder",
+    "sup": "zwaarst",
+    "de": "schwer",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "zuur",
+    "comp": "zuurder",
+    "sup": "zuurst",
+    "de": "sauer",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "raar",
+    "comp": "raarder",
+    "sup": "raarst",
+    "de": "seltsam",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "lekker",
+    "comp": "lekkerder",
+    "sup": "lekkerst",
+    "de": "lecker",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "donker",
+    "comp": "donkerder",
+    "sup": "donkerst",
+    "de": "dunkel",
+    "note": "Nach -r kommt -der statt -er"
+   },
+   {
+    "pos": "mager",
+    "comp": "magerder",
+    "sup": "magerst",
+    "de": "mager",
+    "note": "Nach -r kommt -der statt -er"
+   }
+  ]
+ }
 }
